@@ -1,0 +1,26 @@
+symbol,company,sector
+AAPL,Apple,Technology
+MSFT,Microsoft,Technology
+NVDA,NVIDIA,Technology
+ADBE,Adobe,Technology
+INTC,Intel,Technology
+AMGN,Amgen,Healthcare
+GILD,Gilead Sciences,Healthcare
+REGN,Regeneron,Healthcare
+VRTX,Vertex,Healthcare
+ISRG,Intuitive Surgical,Healthcare
+AMZN,Amazon,Consumer
+COST,Costco,Consumer
+SBUX,Starbucks,Consumer
+BKNG,Booking Holdings,Consumer
+CMCSA,Comcast,Consumer
+PYPL,PayPal,Finance
+COIN,Coinbase,Finance
+INTU,Intuit,Finance
+ADP,ADP,Finance
+FISV,Fiserv,Finance
+FANG,Diamondback Energy,Energy
+BKR,Baker Hughes,Energy
+ENPH,Enphase Energy,Energy
+SEDG,SolarEdge,Energy
+PLUG,Plug Power,Energy

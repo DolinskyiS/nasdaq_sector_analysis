@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NASDAQ Sector Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://code.highcharts.com/highcharts.js"></script>
+  <script src="https://code.highcharts.com/highcharts-more.js"></script>
+  <script src="https://code.highcharts.com/modules/heatmap.js"></script>
+  <script src="https://code.highcharts.com/modules/exporting.js"></script>
+  <script src="https://code.highcharts.com/modules/accessibility.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">DVIS4ILV Dashboard Project</p>
+    <h1>NASDAQ Sector Dashboard</h1>
+    <p class="subtitle">Explore sector performance, stocks inside each sector, trading volume, and how much the yearly high-to-low price range fluctuates.</p>
+  </header>
+
+  <nav class="nav">
+    <a href="#overview">Overview</a>
+    <a href="#sector">Sector Details</a>
+    <a href="#stocks">Stocks</a>
+    <a href="#risk">High–Low Range</a>
+  </nav>
+
+  <main>
+    <section class="panel controls-panel">
+      <div>
+        <h2>Dashboard controls</h2>
+        <p>Use the filters to reduce clutter and inspect one sector or one stock.</p>
+      </div>
+      <div class="controls">
+        <label>Sector
+          <select id="sectorFilter"><option value="All">All sectors</option></select>
+        </label>
+        <label>Stock
+          <select id="stockFilter"><option value="All">All stocks</option></select>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel" id="overview">
+      <h2>1. Overview</h2>
+      <div id="kpiCards" class="kpis"></div>
+      <div class="grid one">
+        <article class="chart-card"><div id="returnLine"></div></article>
+      </div>
+      <div class="grid two">
+        <article class="chart-card"><div id="sectorComparison"></div></article>
+        <article class="chart-card"><div id="returnHeatmap"></div></article>
+      </div>
+    </section>
+
+    <section class="panel" id="sector">
+      <h2>2. Sector Details</h2>
+      <p class="section-note">This section shows the sectors' volume and high-low range information.</p>
+      <div class="grid two">
+        <article class="chart-card"><div id="rangeTrend"></div></article>
+        <article class="chart-card"><div id="volumeTrend"></div></article>
+      </div>
+    </section>
+
+    <section class="panel" id="stocks">
+      <h2>3. Stocks Inside the Sector</h2>
+      <div class="grid one">
+        <article class="chart-card"><div id="stockPrices"></div></article>
+      </div>
+      <div class="grid two">
+        <article class="chart-card"><div id="stockReturns"></div></article>
+        <article class="chart-card"><div id="stockRangeBars"></div></article>
+      </div>
+      <div class="table-wrap">
+        <table id="stockTable">
+          <thead>
+            <tr><th>Symbol</th><th>Company</th><th>Sector</th><th>Total Return</th><th>Avg High–Low Range</th><th>Avg Volume</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="risk">
+      <h2>4. High–Low Range Fluctuation</h2>
+      <p class="section-note">Here “fluctuation” means the yearly high-to-low range as a percentage of the average of high and low: (high − low) / ((high + low) / 2).</p>
+      <div class="grid two">
+        <article class="chart-card"><div id="riskReturnScatter"></div></article>
+        <article class="chart-card"><div id="rangeBoxplot"></div></article>
+      </div>
+      <div class="grid one">
+        <article class="chart-card"><div id="selectedStockRange"></div></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>Built with Highcharts, HTML, CSS, and JavaScript.</footer>
+  <script src="js/dashboard-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
